@@ -1,0 +1,7 @@
+{
+  "name": "Mood App",
+  "short_name": "Mood",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#6C63FF"
+}

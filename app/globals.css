@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #f5f6fa;
+  color: #1a1a1a; /* Improves readability */
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-2xl p-4 shadow-sm border border-gray-100;
+  }
+
+  .btn-primary {
+    @apply bg-[#6C63FF] text-white py-3 rounded-xl w-full font-medium 
+           transition-all duration-200 
+           hover:bg-[#5b54e0] 
+           active:scale-[0.98] 
+           disabled:bg-gray-300 disabled:cursor-not-allowed;
+  }
+}
